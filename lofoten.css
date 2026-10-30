@@ -35,6 +35,7 @@
   --magenta: #C99BB4; /* 字符串 */
   --bright-magenta: #BD729C; /* 静态方法 */
 
+  --debug: #a8189a;
   --error: #B97878;
   --warning: #C99470;
 }
