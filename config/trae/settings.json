@@ -68,5 +68,6 @@
     }
   },
   "trae.floatingChat.enabled": false,
-  "window.autoDetectColorScheme": false
+  "window.autoDetectColorScheme": false,
+  "nim.notificationVerbosity": "none"
 }

@@ -17,7 +17,7 @@
 	"markdown.plugin.externalEmbed": false,
 	"renderer.fileUrls": true,
 	"style.editor.fontSize": 16,
-	"style.editor.fontFamily": "Shanggu Sans HW SC",
+	"style.editor.fontFamily": "Shanggu Sans SC",
 	"style.editor.monospaceFontFamily": "UbuntuSansMono NF",
 	"style.viewer.fontFamily": "",
 	"ui.layout": {
