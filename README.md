@@ -72,10 +72,10 @@ ln -s ~/<OsPreferences>/config/trae/settings.json ~/.config/Trae/User/settings.j
 
 - `Lofoten Vscode Theme`
   - [https://github.com/prisvrax/lofoten-vscode-theme/](https://github.com/prisvrax/lofoten-vscode-theme)
-  - `based on `Mohd Zaid`'s `Kiro Theme`
+  - based on `Mohd Zaid`'s `Kiro Theme`
 - `Lofoten Vscode Icons`
   - [https://github.com/lokalius/lofoten-vscode-icons/](https://github.com/lokalius/lofoten-vscode-icons)
-  - `based on `Comdec`'s `Simple Icons`
+  - based on `Comdec`'s `Simple Icons`
 
 |插件|链接|作者|描述|
 | -------------------------| -----------------------------| -----------------| -----------------|
