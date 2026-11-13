@@ -4,7 +4,7 @@
 | -------------------------| -----------------------------| -----------------| -----------------|
 |Font|`Ubuntu Sans`|[https://design.ubuntu.com/font](https://design.ubuntu.com/font)||
 |Font|Petrona|[https://github.com/RingoSeeber/Petrona/](https://github.com/RingoSeeber/Petrona)||
-|Font|也字工厂淡淡黑|[https://www.yefont.com/](https://www.yefont.com/fontDetails/316)||
+|Font|漓雨手书|[https://github.com/InkPantherType/LiyuShoushu/](https://github.com/InkPantherType/LiyuShoushu)||
 |Font|尙古字体|[https://github.com/GuiWonder/Shanggu/](https://github.com/GuiWonder/Shanggu)||
 |Gtk|`Andromeda`|[https://www.pling.com/p/2039961](https://www.pling.com/p/2039961)||
 |Icons|`Azure Glassy Dark Icons`|[https://www.pling.com/p/2154036](https://www.pling.com/p/2154036)||
@@ -70,10 +70,15 @@ ln -s ~/<OsPreferences>/config/trae/settings.json ~/.config/Trae/User/settings.j
 
 #### Extension
 
+- `Lofoten Vscode Theme`
+  - [https://github.com/prisvrax/lofoten-vscode-theme/](https://github.com/prisvrax/lofoten-vscode-theme)
+  - `based on `Mohd Zaid`'s `Kiro Theme`
+- `Lofoten Vscode Icons`
+  - [https://github.com/lokalius/lofoten-vscode-icons/](https://github.com/lokalius/lofoten-vscode-icons)
+  - `based on `Comdec`'s `Simple Icons`
+
 |插件|链接|作者|描述|
 | -------------------------| -----------------------------| -----------------| -----------------|
-|`Kiro Theme`|[https://marketplace.visualstudio.com/items?itemName=MohdZaid.kiro-theme](https://marketplace.visualstudio.com/items?itemName=MohdZaid.kiro-theme)|`Mohd Zaid`||
-|`Simple Icons`|[https://marketplace.visualstudio.com/items?itemName=Comdec.simple-icons](https://marketplace.visualstudio.com/items?itemName=Comdec.simple-icons)|`Comdec`||
 |`Pylance`|[https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)|`Microsoft`|`python` LSP|
 
 #### VSIX Download in Browser
