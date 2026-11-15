@@ -31,8 +31,8 @@ colorspace = "display-p3"
 [fonts]
 size = 20
 symbol-map = [
-  { start = "4E00", end = "9FFF", font-family = "也字工厂淡淡黑大字库" },
-  { start = "3400", end = "4DBF", font-family = "也字工厂淡淡黑大字库" },
+  { start = "4E00", end = "9FFF", font-family = "Liyu Shoushu" },
+  { start = "3400", end = "4DBF", font-family = "尙古黑体SC" },
   { start = "20000", end = "2A6DF", font-family = "尙古黑体SC" }
 ]
 hinting = true
