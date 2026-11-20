@@ -101,12 +101,12 @@ map gu :cd /usr
 map gh :cd ~
 map gc :cd ~/.config
 map gl :cd ~/.local
-map gd :cd ~/下载
+map gd :cd ~/Downloads
 
 cmap <esc> cmd-escape
 cmap <enter> cmd-enter
 cmap <down> cmd-history-next
-cmap <up> cmd-history-preview
+cmap <up> cmd-history-prev
 cmap <left> cmd-left
 cmap <right> cmd-right
 cmap <home> cmd-home
@@ -117,7 +117,7 @@ cmap <tab> # cmd-complete
 cmap <c-j> # cmd-enter
 cmap <c-c> # cmd-interrupt
 cmap <c-n> # cmd-history-next
-cmap <c-p> # cmd-history-preview
+cmap <c-p> # cmd-history-prev
 cmap <c-b> # cmd-left
 cmap <c-f> # cmd-right
 cmap <c-a> # cmd-home

@@ -69,5 +69,6 @@
   },
   "trae.floatingChat.enabled": false,
   "window.autoDetectColorScheme": false,
-  "nim.notificationVerbosity": "none"
+  "nim.notificationVerbosity": "none",
+  "editor.unicodeHighlight.nonBasicASCII": false
 }
