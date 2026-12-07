@@ -7,29 +7,31 @@
   "editor.tabSize": 2,
   "editor.insertSpaces": true,
   "editor.rulers": [
-      { "column": 100, "color": "#445D6A" }
+    {
+      "column": 100,
+      "color": "#445D6A"
+    }
   ],
   "window.zoomLevel": 1.3,
-  "editor.inlineSuggest.fontFamily": "'UbuntuSansMono Nerd Font', 'YEFONTDanDanHeiDZK', 'Shanggu Sans SC'",
-  "debug.console.fontFamily": "'UbuntuSansMono Nerd Font', 'YEFONTDanDanHeiDZK', 'Shanggu Sans SC'",
-  "chat.editor.fontFamily": "'UbuntuSansMono Nerd Font', 'YEFONTDanDanHeiDZK', 'Shanggu Sans SC'",
-  "chat.fontFamily": "'UbuntuSansMono Nerd Font', 'YEFONTDanDanHeiDZK', 'Shanggu Sans SC'",
-  "markdown.preview.fontFamily": "'UbuntuSansMono Nerd Font', 'YEFONTDanDanHeiDZK', 'Shanggu Sans SC'",
-  "workbench.colorTheme": "Lofoten Dark",
+  "editor.inlineSuggest.fontFamily": "'Sono', 'UbuntuSansMono Nerd Font', 'Liyu Shoushu', 'Shanggu Sans SC'",
+  "debug.console.fontFamily": "'Sono', 'UbuntuSansMono Nerd Font', 'Liyu Shoushu', 'Shanggu Sans SC'",
+  "chat.editor.fontFamily": "'Sono', 'UbuntuSansMono Nerd Font', 'Liyu Shoushu', 'Shanggu Sans SC'",
+  "chat.fontFamily": "'Sono', 'UbuntuSansMono Nerd Font', 'Liyu Shoushu', 'Shanggu Sans SC'",
+  "markdown.preview.fontFamily": "'Sono', 'UbuntuSansMono Nerd Font', 'Liyu Shoushu', 'Shanggu Sans SC'",
   "workbench.iconTheme": "simple-icons",
   "git.openRepositoryInParentFolders": "never",
   "trae.guide.neverShowNoticeForLanguages": [
-      "node",
-      "python"
+    "node",
+    "python"
   ],
   "editor.unicodeHighlight.allowedLocales": {
-      "zh-hans": true
+    "zh-hans": true
   },
   "editor.unicodeHighlight.includeStrings": false,
   "python.languageServer": "Pylance",
   "debugpy.debugJustMyCode": false,
   "python-envs.alwaysUseUv": false,
-  "editor.codeLensFontFamily": "'UbuntuSansMono Nerd Font', 'YEFONTDanDanHeiDZK', 'Shanggu Sans SC'",
+  "editor.codeLensFontFamily": "'Sono', 'UbuntuSansMono Nerd Font', 'Liyu Shoushu', 'Shanggu Sans SC'",
   "explorer.confirmDelete": false,
   "git.enableStatusBarSync": false,
   "git.showCommitInput": false,
@@ -70,5 +72,8 @@
   "trae.floatingChat.enabled": false,
   "window.autoDetectColorScheme": false,
   "nim.notificationVerbosity": "none",
-  "editor.unicodeHighlight.nonBasicASCII": false
+  "editor.unicodeHighlight.nonBasicASCII": false,
+  "workbench.colorTheme": "Lofoten Dark",
+  "trae.tab.enableCueFlow": false,
+  "trae.tab.enableSmartEdit": false
 }

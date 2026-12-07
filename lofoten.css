@@ -35,7 +35,14 @@
   --magenta: #C99BB4; /* 字符串 */
   --bright-magenta: #BD729C; /* 静态方法 */
 
-  --debug: #a8189a;
+  --debug: #A8189A;
   --error: #B97878;
   --warning: #C99470;
+
+  --git-add: #AAC694;
+  --git-modified: #C2845A;
+  --git-deleted: #DC8E8E;
+  --git-conflict: #B97878;
+  --git-untracked: #6A8DA5;
+  --git-ignored: #7A9595;
 }
