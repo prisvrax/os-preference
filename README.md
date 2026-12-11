@@ -51,6 +51,7 @@
 ln -s ~/<OsPreferences>/profile ~/.profile
 ln -s ~/<OsPreferences>/murex_profile ~/.murex_profile
 ln -s ~/<OsPreferences>/config/g ~/.config/g
+ln -s ~/<OsPreferences>/config/lf ~/.config/lf
 ln -s ~/<OsPreferences>/config/murex ~/.config/murex
 ln -s ~/<OsPreferences>/config/pypoetry ~/.config/pypoetry
 ln -s ~/<OsPreferences>/config/joplin-desktop/* ~/.config/joplin-desktop/

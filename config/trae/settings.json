@@ -75,5 +75,6 @@
   "editor.unicodeHighlight.nonBasicASCII": false,
   "workbench.colorTheme": "Lofoten Dark",
   "trae.tab.enableCueFlow": false,
-  "trae.tab.enableSmartEdit": false
+  "AI.toolcall.v2.ide.command.mode": "whitelist",
+  "AI.toolcall.v2.solo.command.mode": "whitelist"
 }
